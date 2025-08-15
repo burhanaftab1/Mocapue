@@ -21,7 +21,7 @@ public class OpenMoCapUE : ModuleRules
             "SlateCore"
         });
 
-        // Optional third-party toggles; actual integration can be added later.
+        
         PublicDefinitions.Add("OMC_ONNX=0");
         PublicDefinitions.Add("OMC_FREENECT2=0");
     }
